@@ -1,0 +1,28 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+}
+
+.filterField {
+  flex: 1 1 280px;
+  max-width: 480px;
+  min-width: min(100%, 240px);
+}
+
+.filterLabel {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.filterSelect {
+  width: 100%;
+}

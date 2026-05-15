@@ -1,0 +1,69 @@
+.root {
+  padding: 0;
+}
+
+.tabBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 20px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.tabButton {
+  flex: 1 1 140px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4B5563;
+  background: transparent;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.tabButton:hover:not(.tabButtonActive) {
+  color: #111827;
+  background: #F3F4F6;
+}
+
+.tabButtonActive {
+  color: #FFFFFF;
+  background: #2563EB;
+  box-shadow: 0 1px 3px rgba(37, 99, 235, 0.35);
+}
+
+.tabIcon {
+  display: inline-flex;
+  font-size: 16px;
+  color: #6B7280;
+}
+
+.tabButtonActive .tabIcon {
+  color: #FFFFFF;
+}
+
+.tabBody {
+  min-height: 120px;
+  padding: 8px 0 24px;
+}
+
+.summaryStack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}

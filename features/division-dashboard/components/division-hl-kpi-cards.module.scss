@@ -1,0 +1,463 @@
+.outerCard {
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  background: #FAFAFA;
+}
+
+.outerCard :global(.ant-card-head) {
+  border-bottom: 1px solid #E8E8E8;
+  font-weight: 700;
+}
+
+.outerCard :global(.ant-card-head-title) {
+  flex: 1;
+  min-width: 0;
+  padding-inline-end: 0;
+}
+
+.outerCard :global(.ant-card-body) {
+  padding: 20px;
+}
+
+.summaryBadgeStrip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.summaryBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 5px 12px;
+  border-radius: 20px;
+  border-style: solid;
+  border-width: 1px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.summaryBadgeIcon {
+  display: inline-flex;
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.summaryBadgeText {
+  min-width: 0;
+  word-break: break-word;
+}
+
+.summaryBadgeWarning {
+  border-color: #FAAD14;
+  color: #D48806;
+  background: #FFFBE6;
+}
+
+.summaryBadgeDanger {
+  border-color: #FF4D4F;
+  color: #CF1322;
+  background: #FFF1F0;
+}
+
+.cardHead {
+  width: 100%;
+}
+
+.cardHeadRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cardHeadTitle {
+  flex: 1;
+  min-width: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #262626;
+}
+
+.cardHeadFilters {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.regionSelectHeader {
+  flex-shrink: 0;
+  width: min(168px, 34vw);
+  min-width: 120px;
+}
+
+.regionSelectHeader :global(.ant-select-selector) {
+  min-height: 32px;
+}
+
+.periodSelectHeader {
+  flex-shrink: 0;
+  width: min(220px, 36vw);
+  min-width: 152px;
+}
+
+.periodSelectHeader :global(.ant-select-selector) {
+  min-height: 32px;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+  align-items: stretch;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.metricCard {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border-style: solid;
+  border-width: 1px;
+  padding: 14px 14px 10px;
+  line-height: 1.5;
+
+  &:hover {
+    z-index: 20;
+  }
+}
+
+.cardGood {
+  border-color: #B7EB8F;
+  background: #F6FFED;
+
+  .mainScore,
+  .mainScoreSuffix {
+    color: #237804;
+  }
+}
+
+.cardNormal {
+  border-color: #91D5FF;
+  background: #E6F7FF;
+
+  .mainScore,
+  .mainScoreSuffix {
+    color: #0958D9;
+  }
+}
+
+.cardBad {
+  border-color: #FFA39E;
+  background: #FFF1F0;
+
+  .mainScore,
+  .mainScoreSuffix {
+    color: #A8071A;
+  }
+}
+
+.cardEmpty {
+  border-color: #D9D9D9;
+  background: #FAFAFA;
+
+  .mainScore,
+  .mainScoreSuffix {
+    color: #8C8C8C;
+  }
+}
+
+.cardTitleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
+
+.cardTitle {
+  flex: 1;
+  min-width: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+  line-height: 1.5;
+  min-height: 3em;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow-wrap: break-word;
+}
+
+.titleInfoIcon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  font-size: 16px;
+  color: #1677FF;
+  cursor: help;
+}
+
+.gaugeBlock {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  width: 100%;
+}
+
+.metricCardFooter {
+  flex-shrink: 0;
+  width: 100%;
+  min-width: 0;
+  margin-top: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  box-sizing: border-box;
+  padding: 6px 2px 0;
+}
+
+.metricCardTrendNote {
+  max-width: 100%;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  word-break: break-word;
+}
+
+.metricCardTrendUp {
+  color: #95DE64;
+}
+
+.metricCardTrendDown {
+  color: #FF4D4F;
+}
+
+.metricCardTrendFlat {
+  color: #8C8C8C;
+}
+
+.metricCardFooterText {
+  display: block;
+  margin: 0;
+  max-width: 100%;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #595959;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.donutWrap {
+  position: relative;
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+}
+
+.donutChart {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donutChart :global(canvas) {
+  outline: none;
+}
+
+.centerStack {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 8px;
+  pointer-events: none;
+}
+
+.centerValueRow {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px;
+  max-width: 100%;
+}
+
+.mainScore {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.mainScoreSuffix {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.tooltipBody {
+  max-width: 400px;
+  line-height: 1.5;
+  font-size: 12px;
+}
+
+.tooltipSection {
+  margin-bottom: 10px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.tooltipLabel {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.tooltipText {
+  margin: 0;
+  color: #434343;
+}
+
+.metricCardFooterBody {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 4px;
+}
+
+.warnListLink:global(.ant-btn-link) {
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #1677FF;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.warnListLink:global(.ant-btn-link:hover) {
+  color: #4096FF;
+  text-decoration: underline;
+}
+
+.locCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.5;
+}
+
+.locRegion {
+  font-size: 12px;
+  color: #8C8C8C;
+}
+
+.locFacility {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.areaNameNavLink {
+  padding: 0;
+  height: auto;
+  vertical-align: baseline;
+}
+
+.nameCell {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+  line-height: 1.5;
+}
+
+.motivationBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid #FF7875;
+  background: #FFF1F0;
+  color: #A8071A;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.challengeTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.challengeTag {
+  margin: 0;
+  border-color: #D9D9D9;
+  color: #262626;
+  background: #FFFFFF;
+  line-height: 1.5;
+}
+
+.countermeasureLink:global(.ant-btn-link) {
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #FF4D4F;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.countermeasureLink:global(.ant-btn-link:hover) {
+  color: #CF1322;
+  text-decoration: underline;
+}
+
+.cellMuted {
+  color: #8C8C8C;
+  font-size: 13px;
+}

@@ -1,0 +1,79 @@
+.root {
+  margin-bottom: 24px;
+}
+
+.legend {
+  margin-top: 12px;
+  line-height: 1.5;
+  color: var(--ant-color-text-secondary);
+  font-size: 12px;
+}
+
+.legendIntro {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--ant-color-text);
+}
+
+.legendItems {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  line-height: 1.5;
+}
+
+.legendSep {
+  color: #D9D9D9;
+  user-select: none;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.card {
+  border-radius: 8px;
+  border-style: solid;
+  border-width: 1px;
+  line-height: 1.5;
+}
+
+.cardBad {
+  border-color: #FF7875;
+  background: #FFF1F0;
+}
+
+.cardNormal {
+  border-color: #69B1FF;
+  background: #E6F4FF;
+}
+
+.cardGood {
+  border-color: #73D13D;
+  background: #F6FFED;
+}
+
+.cardEmpty {
+  border-color: #D9D9D9;
+  background: #FAFAFA;
+}
+
+.cardTitle {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--ant-color-text);
+  line-height: 1.5;
+}
+
+.score {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--ant-color-text);
+  line-height: 1.5;
+}

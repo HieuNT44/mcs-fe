@@ -1,0 +1,9 @@
+Time,Area,Facility,Name,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12
+2/1/2026 9:00:01,Tokyo/Kanagawa #1,GH江戸川鹿骨,モックA,4,4,4,4,4,4,4,4,4,Staff dev / care quality,4,エリアモック回答（江戸川鹿骨）
+2/1/2026 9:05:02,Tokyo/Kanagawa #1,GH江戸川鹿骨,モックB,3,3,4,3,3,3,3,3,3,Turnover / shift gaps,3,エリアモック回答（江戸川鹿骨）
+2/1/2026 10:00:01,Tokyo/Kanagawa #1,GH葛飾奥戸,モックC,5,4,5,4,4,4,4,4,4,Problem staff handling,4,エリアモック回答（葛飾奥戸）
+2/1/2026 10:05:02,Tokyo/Kanagawa #1,GH葛飾奥戸,モックD,4,3,4,4,3,4,3,3,3,Staff dev / care quality,3,エリアモック回答（葛飾奥戸）
+2/1/2026 11:00:01,Tokyo/Kanagawa #1,GH葛飾青戸,モックE,4,4,4,4,5,4,4,4,4,Office work (PC),4,エリアモック回答（葛飾青戸）
+2/1/2026 11:05:02,Tokyo/Kanagawa #1,GH葛飾青戸,モックF,3,3,3,3,3,3,3,3,3,Resident sales,3,エリアモック回答（葛飾青戸）
+2/1/2026 12:00:01,Tokyo/Kanagawa #1,GH葛飾西亀有,モックG,4,4,4,4,4,4,4,4,5,Family handling,5,エリアモック回答（葛飾西亀有）
+2/1/2026 12:05:02,Tokyo/Kanagawa #1,GH葛飾西亀有,モックH,3,4,3,4,3,4,3,4,3,Local/government liaison,3,エリアモック回答（葛飾西亀有）

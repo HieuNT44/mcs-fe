@@ -1,0 +1,30 @@
+{
+  "documents": [
+    {
+      "id": "hl-2025-02-zenkoku",
+      "displayName": "【全社】HLアンケート　2025.02.csv",
+      "storedFileName": "hl-2025-02-zenkoku.csv",
+      "documentDate": "2025-02-01",
+      "respondentCount": 343,
+      "uploadedAt": "2025-02-01T00:00:00.000Z",
+      "uploadStatus": "done",
+      "uploadedByUserId": "system",
+      "uploadedByDisplayName": "システム",
+      "surveyStream": "hl_manager",
+      "isSystemSeed": true
+    },
+    {
+      "id": "staff-facility-2025",
+      "displayName": "施設スタッフアンケート（2025）",
+      "storedFileName": "staff-facility-2025.csv",
+      "documentDate": "2025-08-01",
+      "respondentCount": 4991,
+      "uploadedAt": "2025-08-01T00:00:00.000Z",
+      "uploadStatus": "done",
+      "uploadedByUserId": "system",
+      "uploadedByDisplayName": "システム",
+      "surveyStream": "facility_staff",
+      "isSystemSeed": true
+    }
+  ]
+}

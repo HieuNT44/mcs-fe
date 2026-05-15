@@ -1,0 +1,156 @@
+// SmartHR tokens - see DESIGN.md
+$border-default: #D6D3D0;
+$product-main: #0077C7;
+
+.AuthenticatedAppShell {
+  min-height: 100vh;
+}
+
+.AuthenticatedAppShell__sider {
+  border-right: 1px solid $border-default;
+}
+
+.AuthenticatedAppShell__sider:global(.ant-layout-sider-collapsed) .AuthenticatedAppShell__menuWrapper,
+.AuthenticatedAppShell__sider:global(.ant-layout-sider-collapsed) .AuthenticatedAppShell__siderFooter {
+  padding-inline: 8px;
+}
+
+.AuthenticatedAppShell__siderBody {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.AuthenticatedAppShell__menuWrapper {
+  flex: 1;
+  min-height: 0;
+  padding-block: 16px;
+  padding-inline: 12px;
+  overflow-y: auto;
+}
+
+.AuthenticatedAppShell__menu {
+  border-inline-end: none;
+
+  :global(.ant-menu-item) {
+    width: 100%;
+    height: 44px;
+    margin-block: 4px;
+    margin-inline: 0;
+    padding-inline: 14px;
+    border-radius: 10px;
+    line-height: 1.5;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  :global(.ant-menu-item-selected) {
+    background-color: #E6F2FB;
+    color: $product-main;
+  }
+
+  :global(.ant-menu-item-selected:hover) {
+    background-color: #E6F2FB;
+    color: $product-main;
+  }
+}
+
+.AuthenticatedAppShell__siderFooter {
+  flex-shrink: 0;
+  padding: 12px;
+  border-top: 1px solid $border-default;
+  background: #FFFFFF;
+}
+
+.AuthenticatedAppShell__logoutBtn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 40px;
+  font-weight: 600;
+}
+
+.AuthenticatedAppShell__logoutBtn_collapsed {
+  justify-content: center;
+  width: 100%;
+  padding-inline: 0;
+}
+
+.AuthenticatedAppShell__logoLink {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  height: 64px;
+  padding: 8px 12px;
+  line-height: 1.5;
+  background: #FFFFFF;
+  border-bottom: 1px solid $border-default;
+}
+
+.AuthenticatedAppShell__logo {
+  display: block;
+  height: 28px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.AuthenticatedAppShell__logo_collapsed {
+  max-width: 56px;
+}
+
+.AuthenticatedAppShell__inner {
+  transition: margin-left 0.2s ease;
+}
+
+.AuthenticatedAppShell__header {
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  line-height: 1.5;
+}
+
+.AuthenticatedAppShell__headerLeft {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.AuthenticatedAppShell__headerDivider {
+  height: 32px;
+  margin-block: 0;
+  margin-inline: 8px;
+  border-inline-start-width: 2px;
+  border-inline-start-style: solid;
+  border-inline-start-color: #AAA69F;
+}
+
+.AuthenticatedAppShell__headerTitle {
+  margin: 0;
+  overflow: hidden;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #23221e;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.AuthenticatedAppShell__headerRight {
+  display: flex;
+  align-items: center;
+}
+
+.AuthenticatedAppShell__headerSpacer {
+  flex: 1;
+}
+
+.AuthenticatedAppShell__content {
+  margin-top: 64px;
+  padding: 24px;
+  min-height: calc(100vh - 64px);
+}

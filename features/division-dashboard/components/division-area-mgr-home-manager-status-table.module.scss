@@ -1,0 +1,110 @@
+.DivisionAreaMgrHomeManagerStatusTable {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.pageSectionTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #23221E;
+}
+
+.tableScrollShell {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.statusTable {
+  min-width: 1120px;
+  width: 100%;
+}
+
+.statusTable :global(.ant-table-thead > tr > th) {
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #434343;
+  background: #FAFAFA;
+}
+
+.statusTable :global(.ant-table-tbody > tr > td) {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.facilityCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.facilityBadge {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8C8C8C;
+}
+
+.facilityName {
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: #111827;
+}
+
+.growthStrong {
+  font-weight: 700;
+  color: #2563EB;
+}
+
+.gapBad {
+  font-weight: 600;
+  color: #CF1322;
+}
+
+.q10Cell {
+  vertical-align: top;
+  width: 280px;
+  max-width: 280px;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+.tagsWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.tagsWrap .tagItem {
+  margin: 0;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  white-space: normal;
+  word-break: break-word;
+  border-color: #F48FB1;
+  color: #880E4F;
+  background: #FCE4EC;
+  line-height: 1.5;
+}
+
+.actionButton {
+  border-color: #1890FF;
+  color: #1890FF;
+  font-weight: 600;
+}
+
+.actionButton:not(:disabled):hover {
+  border-color: #40A9FF;
+  color: #096DD9;
+}

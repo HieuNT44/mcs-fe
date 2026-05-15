@@ -1,0 +1,2975 @@
+{
+  "source": "Facility_Roster_27th_2026-02.md",
+  "generatedNote": "Regenerate with: node scripts/parse-facility-roster-md.mjs",
+  "areaCount": 38,
+  "totalFacilities": 375,
+  "areas": [
+    {
+      "sectionTitle": "Hokkaido #1 / Hokkaido khu 1",
+      "areaNameJa": "北海道第1",
+      "areaManager": "福士 裕也",
+      "facilityCountDeclared": 6,
+      "facilityCountParsed": 6,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "札幌福住",
+          "facilityType": "Other",
+          "homeLeader": "井上 浩永",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "札幌川沿",
+          "facilityType": "Other",
+          "homeLeader": "飯田 明美",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "札幌平岡",
+          "facilityType": "Other",
+          "homeLeader": "井幡 摩希子",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "札幌星置",
+          "facilityType": "Other",
+          "homeLeader": "（福士 裕也） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "石狩花川",
+          "facilityType": "Other",
+          "homeLeader": "大村 祐太",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "札幌西岡",
+          "facilityType": "Other",
+          "homeLeader": "池田 さやか",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Hokkaido #2 / Hokkaido khu 2",
+      "areaNameJa": "北海道第2",
+      "areaManager": "松村 裕介",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 7,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "帯広西11条",
+          "facilityType": "Other",
+          "homeLeader": "山川 幸美",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "帯広東12条",
+          "facilityType": "Other",
+          "homeLeader": "鈴木 千晶",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "帯広共栄",
+          "facilityType": "Other",
+          "homeLeader": "佐々木 美江",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "帯広若葉",
+          "facilityType": "Other",
+          "homeLeader": "久保田 里香",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "根室",
+          "facilityType": "Other",
+          "homeLeader": "尾亦 真由美",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "なかしべつ",
+          "facilityType": "Other",
+          "homeLeader": "釜 亜矢",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "おとふけ",
+          "facilityType": "Other",
+          "homeLeader": "神 涼太",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Miyagi / Akita / Miyagi & Akita",
+      "areaNameJa": "宮城・秋田",
+      "areaManager": "（遠藤 武雄）",
+      "facilityCountDeclared": 13,
+      "facilityCountParsed": 13,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "仙台岩切",
+          "facilityType": "Other",
+          "homeLeader": "木村 卓史",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "仙台実沢",
+          "facilityType": "Other",
+          "homeLeader": "本間 裕之",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "仙台東中田",
+          "facilityType": "Other",
+          "homeLeader": "髙橋 悟",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "仙台茂庭台",
+          "facilityType": "Other",
+          "homeLeader": "三浦 奈緒",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "仙台燕沢",
+          "facilityType": "Other",
+          "homeLeader": "小澤 一正",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "石巻開北",
+          "facilityType": "Other",
+          "homeLeader": "成沢 めぐみ",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "石巻蛇田",
+          "facilityType": "Other",
+          "homeLeader": "松本 清美",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "多賀城笠神",
+          "facilityType": "Other",
+          "homeLeader": "鎌田 春江",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "秋田桜",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "進藤 一美"
+        },
+        {
+          "index": 10,
+          "facilityName": "秋田外旭川",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "小野 諭"
+        },
+        {
+          "index": 11,
+          "facilityName": "ST秋田外旭川",
+          "facilityType": "ST",
+          "homeLeader": "—",
+          "deputy": "櫻田 いずみ"
+        },
+        {
+          "index": 12,
+          "facilityName": "秋田千秋中島町",
+          "facilityType": "Other",
+          "homeLeader": "嶋﨑 基樹",
+          "deputy": "—"
+        },
+        {
+          "index": 13,
+          "facilityName": "仙台永和台",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "我妻 和也"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Fukushima #1 / Yamagata / Fukushima 1 & Yamagata",
+      "areaNameJa": "福島第1・山形",
+      "areaManager": "菅野 美穂",
+      "facilityCountDeclared": 8,
+      "facilityCountParsed": 13,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "福島宮代",
+          "facilityType": "Other",
+          "homeLeader": "橋本 達也",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "福島飯坂",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "西戸 伶奈"
+        },
+        {
+          "index": 3,
+          "facilityName": "福島飯坂湯野",
+          "facilityType": "Other",
+          "homeLeader": "小林 ふさ子",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "福島桜木町",
+          "facilityType": "Other",
+          "homeLeader": "渡辺 ゆきえ",
+          "deputy": "熊谷 亮"
+        },
+        {
+          "index": 5,
+          "facilityName": "福島渡利",
+          "facilityType": "Other",
+          "homeLeader": "渡邉 栄子",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "伊達保原",
+          "facilityType": "Other",
+          "homeLeader": "三浦 百合子",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "山形前田町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "情野 徹"
+        },
+        {
+          "index": 8,
+          "facilityName": "山形北町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "仁井田 怜"
+        },
+        {
+          "index": 9,
+          "facilityName": "二本松油井",
+          "facilityType": "Other",
+          "homeLeader": "岩本 陽介",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "郡山日和田",
+          "facilityType": "Other",
+          "homeLeader": "筑井 章介",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "いわき平窪",
+          "facilityType": "Other",
+          "homeLeader": "河内 和夫",
+          "deputy": "—"
+        },
+        {
+          "index": 12,
+          "facilityName": "いわき下荒川",
+          "facilityType": "Other",
+          "homeLeader": "柿崎 洋子",
+          "deputy": "—"
+        },
+        {
+          "index": 13,
+          "facilityName": "いわき若葉台",
+          "facilityType": "Other",
+          "homeLeader": "伊藤 はるみ",
+          "deputy": "林 利幸"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Saitama #1 / Saitama khu 1",
+      "areaNameJa": "埼玉第1",
+      "areaManager": "新村 真知子",
+      "facilityCountDeclared": 9,
+      "facilityCountParsed": 9,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "和光中央",
+          "facilityType": "Other",
+          "homeLeader": "(石崎 葉子) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "新座東",
+          "facilityType": "Other",
+          "homeLeader": "藤浪 麻里子",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "川口東内野",
+          "facilityType": "Other",
+          "homeLeader": "原田 尚志",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "川口東領家",
+          "facilityType": "Other",
+          "homeLeader": "（伊藤 嘉彦） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "川口仲町",
+          "facilityType": "Other",
+          "homeLeader": "元木 尚美",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "川口戸塚",
+          "facilityType": "Other",
+          "homeLeader": "伊藤 嘉彦",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "戸田笹目",
+          "facilityType": "Other",
+          "homeLeader": "久高 咲紀",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "春日部一ノ割",
+          "facilityType": "Other",
+          "homeLeader": "三好 胤美",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "春日部豊春",
+          "facilityType": "Other",
+          "homeLeader": "戸村 順一",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Saitama #2 / Saitama khu 2",
+      "areaNameJa": "埼玉第2",
+      "areaManager": "（平山 貴基）",
+      "facilityCountDeclared": 10,
+      "facilityCountParsed": 10,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "八潮",
+          "facilityType": "Other",
+          "homeLeader": "石崎 葉子",
+          "deputy": "余田 更予"
+        },
+        {
+          "index": 2,
+          "facilityName": "三郷戸ヶ崎",
+          "facilityType": "Other",
+          "homeLeader": "笠井 沙緒里",
+          "deputy": "小島 直人"
+        },
+        {
+          "index": 3,
+          "facilityName": "越谷",
+          "facilityType": "Other",
+          "homeLeader": "後藤 祐一",
+          "deputy": "大内 清美"
+        },
+        {
+          "index": 4,
+          "facilityName": "越谷相模",
+          "facilityType": "Other",
+          "homeLeader": "岩下 雪絵",
+          "deputy": "千葉 智大"
+        },
+        {
+          "index": 5,
+          "facilityName": "草加谷塚",
+          "facilityType": "Other",
+          "homeLeader": "木下 敬太",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "越谷平方",
+          "facilityType": "Other",
+          "homeLeader": "藤田 歩美",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "久喜吉羽",
+          "facilityType": "Other",
+          "homeLeader": "高野 剛志",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "久喜本町",
+          "facilityType": "Other",
+          "homeLeader": "寺尾 啓太",
+          "deputy": "川口 英樹"
+        },
+        {
+          "index": 9,
+          "facilityName": "久喜東",
+          "facilityType": "Other",
+          "homeLeader": "（高野 剛志） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "蓮田黒浜",
+          "facilityType": "Other",
+          "homeLeader": "佐藤 史子",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Saitama #3 / Saitama khu 3",
+      "areaNameJa": "埼玉第3",
+      "areaManager": "山口 雄大",
+      "facilityCountDeclared": 8,
+      "facilityCountParsed": 15,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "白岡",
+          "facilityType": "Other",
+          "homeLeader": "西山 健一",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "桶川",
+          "facilityType": "Other",
+          "homeLeader": "安田 邦生",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "北本",
+          "facilityType": "Other",
+          "homeLeader": "岩本 有司",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "神保原",
+          "facilityType": "Other",
+          "homeLeader": "出牛 政子",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "鴻巣",
+          "facilityType": "Other",
+          "homeLeader": "本間 寛和",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "本庄東台",
+          "facilityType": "Other",
+          "homeLeader": "原田 和弥",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "熊谷石原",
+          "facilityType": "Other",
+          "homeLeader": "富岡 千恵子",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "熊谷広瀬",
+          "facilityType": "Other",
+          "homeLeader": "柳瀬 貴史",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "鶴ヶ島三ツ木",
+          "facilityType": "Other",
+          "homeLeader": "下村 竜太",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "飯能川寺",
+          "facilityType": "Other",
+          "homeLeader": "中島 真由美",
+          "deputy": "田島 環"
+        },
+        {
+          "index": 11,
+          "facilityName": "狭山",
+          "facilityType": "Other",
+          "homeLeader": "竹中 晋矢",
+          "deputy": "—"
+        },
+        {
+          "index": 12,
+          "facilityName": "所沢小手指",
+          "facilityType": "Other",
+          "homeLeader": "飯田 美香",
+          "deputy": "—"
+        },
+        {
+          "index": 13,
+          "facilityName": "三芳竹間沢",
+          "facilityType": "Other",
+          "homeLeader": "古谷 知美",
+          "deputy": "—"
+        },
+        {
+          "index": 14,
+          "facilityName": "鳩山",
+          "facilityType": "Other",
+          "homeLeader": "銅 直紀",
+          "deputy": "—"
+        },
+        {
+          "index": 15,
+          "facilityName": "富士見上沢",
+          "facilityType": "Other",
+          "homeLeader": "仁村 聡志",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Saitama Area #5 / Khu vực Saitama 5",
+      "areaNameJa": "埼玉第5エリア",
+      "areaManager": "(池田 功一)",
+      "facilityCountDeclared": 8,
+      "facilityCountParsed": 16,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "南与野",
+          "facilityType": "Other",
+          "homeLeader": "長束 奨奎",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "さいたま中島",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "菅原 孝文"
+        },
+        {
+          "index": 3,
+          "facilityName": "さいたま山久保",
+          "facilityType": "Other",
+          "homeLeader": "岩井 祥一",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "さいたま八王子",
+          "facilityType": "Other",
+          "homeLeader": "菅野 三枝子",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "さいたま三室",
+          "facilityType": "Other",
+          "homeLeader": "（長束 奨奎） *(concurrent / kiêm nhiệm)*",
+          "deputy": "稲葉 理来"
+        },
+        {
+          "index": 6,
+          "facilityName": "さいたま松本",
+          "facilityType": "Other",
+          "homeLeader": "松本 英二",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "東浦和",
+          "facilityType": "Other",
+          "homeLeader": "金剛寺 美保",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "東浦和大間木",
+          "facilityType": "Other",
+          "homeLeader": "久保田 悦史",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "岩槻城北",
+          "facilityType": "Other",
+          "homeLeader": "木村 慎一朗",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "さいたま土呂",
+          "facilityType": "Other",
+          "homeLeader": "谷川 富美",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "大宮櫛引",
+          "facilityType": "Other",
+          "homeLeader": "小島 健太郎",
+          "deputy": "—"
+        },
+        {
+          "index": 12,
+          "facilityName": "大宮吉野町",
+          "facilityType": "Other",
+          "homeLeader": "（曽篠 幸一） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 13,
+          "facilityName": "大宮三橋",
+          "facilityType": "Other",
+          "homeLeader": "安吉 雄大",
+          "deputy": "—"
+        },
+        {
+          "index": 14,
+          "facilityName": "大宮指扇",
+          "facilityType": "Other",
+          "homeLeader": "曽篠 幸一",
+          "deputy": "—"
+        },
+        {
+          "index": 15,
+          "facilityName": "DS大宮指扇",
+          "facilityType": "DS",
+          "homeLeader": "長浜 裕介",
+          "deputy": "—"
+        },
+        {
+          "index": 16,
+          "facilityName": "KY大宮指扇",
+          "facilityType": "KY",
+          "homeLeader": "蓮見 章徳",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Saitama #7 / Saitama khu 7",
+      "areaNameJa": "埼玉第7",
+      "areaManager": "佐藤 崇文",
+      "facilityCountDeclared": 8,
+      "facilityCountParsed": 8,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "上尾原市",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "秋山 友紀江"
+        },
+        {
+          "index": 2,
+          "facilityName": "上尾本町",
+          "facilityType": "Other",
+          "homeLeader": "川村 由美子",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "上尾浅間台",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "尾野 秀昭"
+        },
+        {
+          "index": 4,
+          "facilityName": "川越今福",
+          "facilityType": "Other",
+          "homeLeader": "奥泉 みどり",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "川越大塚新町",
+          "facilityType": "Other",
+          "homeLeader": "(宮島 史歩) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "川越的場",
+          "facilityType": "Other",
+          "homeLeader": "大野 理恵",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "川越小ケ谷",
+          "facilityType": "Other",
+          "homeLeader": "宮島 史歩",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "川越山田",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "小髙 光"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Hokuriku / Vùng Hokuriku",
+      "areaNameJa": "北陸",
+      "areaManager": "木下 真吾",
+      "facilityCountDeclared": 12,
+      "facilityCountParsed": 12,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "勝山荒土",
+          "facilityType": "Other",
+          "homeLeader": "渡邉 一",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "勝山野向",
+          "facilityType": "Other",
+          "homeLeader": "西田 宏樹",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "南砺福光",
+          "facilityType": "Other",
+          "homeLeader": "(齊藤 燎) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "高岡美幸",
+          "facilityType": "Other",
+          "homeLeader": "齊藤 燎",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "上越源",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "古川 宣子"
+        },
+        {
+          "index": 6,
+          "facilityName": "上越石橋",
+          "facilityType": "Other",
+          "homeLeader": "布施 照美",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "上越名立",
+          "facilityType": "Other",
+          "homeLeader": "細谷 剛",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "上越吉川",
+          "facilityType": "Other",
+          "homeLeader": "藤村 由美子",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "柏崎松波",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "土田 麻美"
+        },
+        {
+          "index": 10,
+          "facilityName": "柏崎常盤台",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "長澤 裕樹"
+        },
+        {
+          "index": 11,
+          "facilityName": "柏崎野田",
+          "facilityType": "Other",
+          "homeLeader": "箕輪 圭子",
+          "deputy": "栗林 綾子"
+        },
+        {
+          "index": 12,
+          "facilityName": "ST柏崎野田",
+          "facilityType": "ST",
+          "homeLeader": "箕輪 圭子",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Yamanashi / Yamanashi",
+      "areaNameJa": "山梨",
+      "areaManager": "杉澤 拓美",
+      "facilityCountDeclared": 9,
+      "facilityCountParsed": 9,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "山梨小原西",
+          "facilityType": "Other",
+          "homeLeader": "上野 浩成",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "にらさき",
+          "facilityType": "Other",
+          "homeLeader": "勝原 慎也",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "笛吹石和",
+          "facilityType": "Other",
+          "homeLeader": "川本 恵子",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "甲府住吉",
+          "facilityType": "Other",
+          "homeLeader": "古川 宏恵",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "甲府後屋",
+          "facilityType": "Other",
+          "homeLeader": "大竹 光樹",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "甲府増坪",
+          "facilityType": "Other",
+          "homeLeader": "丸山 佳美",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "甲府中央",
+          "facilityType": "Other",
+          "homeLeader": "早川 佑騎",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "甲府朝気",
+          "facilityType": "Other",
+          "homeLeader": "山本 慎二",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "甲斐長塚",
+          "facilityType": "Other",
+          "homeLeader": "中込 暢",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Nagano / Nagano",
+      "areaNameJa": "長野",
+      "areaManager": "小野 雄一",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 7,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "伊那山寺",
+          "facilityType": "Other",
+          "homeLeader": "（伊藤 正浩） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "岡谷幸町",
+          "facilityType": "Other",
+          "homeLeader": "市川 泰順",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "豊野",
+          "facilityType": "Other",
+          "homeLeader": "小口 寛子",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "長野上松",
+          "facilityType": "Other",
+          "homeLeader": "小林 春子",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "長野吉田",
+          "facilityType": "Other",
+          "homeLeader": "（小林 春子） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "長野鶴賀七瀬",
+          "facilityType": "Other",
+          "homeLeader": "横田 祐也",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "諏訪湖南",
+          "facilityType": "Other",
+          "homeLeader": "伊藤 正浩",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Niigata / Niigata",
+      "areaNameJa": "新潟",
+      "areaManager": "（川崎 俊幸）",
+      "facilityCountDeclared": 5,
+      "facilityCountParsed": 12,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "新潟坂井",
+          "facilityType": "Other",
+          "homeLeader": "矢代 秀子",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "新潟鳥屋野",
+          "facilityType": "Other",
+          "homeLeader": "八幡 將樹",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "三条上須頃",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "森川 和也"
+        },
+        {
+          "index": 4,
+          "facilityName": "長岡悠久",
+          "facilityType": "Other",
+          "homeLeader": "峰尾 浩子",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "長岡琴平",
+          "facilityType": "Other",
+          "homeLeader": "吉田 直子",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "京都円町",
+          "facilityType": "Other",
+          "homeLeader": "東大嶺 友久",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "ST京都円町",
+          "facilityType": "ST",
+          "homeLeader": "（東大嶺 友久） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "京都洛西",
+          "facilityType": "Other",
+          "homeLeader": "谷口 賢",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "京都桂",
+          "facilityType": "Other",
+          "homeLeader": "（亀原 一樹） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "ST京都桂",
+          "facilityType": "ST",
+          "homeLeader": "亀原 一樹",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "京都南箱ノ井",
+          "facilityType": "Other",
+          "homeLeader": "（田中 將晴） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 12,
+          "facilityName": "大和西大寺",
+          "facilityType": "Other",
+          "homeLeader": "増田 光祐",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "West Japan #2 / Tây Nhật Bản khu 2",
+      "areaNameJa": "西日本第2",
+      "areaManager": "（三間 淳平）",
+      "facilityCountDeclared": 6,
+      "facilityCountParsed": 6,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "尼崎武庫之荘",
+          "facilityType": "Other",
+          "homeLeader": "清水 康介",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "尼崎尾浜町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "河室 一世"
+        },
+        {
+          "index": 3,
+          "facilityName": "東大阪加納",
+          "facilityType": "Other",
+          "homeLeader": "田辺 いづみ",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "大津月輪",
+          "facilityType": "Other",
+          "homeLeader": "平野 和也",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "吹田",
+          "facilityType": "Other",
+          "homeLeader": "西山 誠",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "箕面稲",
+          "facilityType": "Other",
+          "homeLeader": "清藤 徹也",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Mie Area / Khu vực Mie",
+      "areaNameJa": "三重エリア",
+      "areaManager": "（山本 城嗣）",
+      "facilityCountDeclared": 12,
+      "facilityCountParsed": 18,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "多度",
+          "facilityType": "Other",
+          "homeLeader": "(山田 寛) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "三重川越町",
+          "facilityType": "Other",
+          "homeLeader": "名和 清貴",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "国府",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "岡井 勝恵"
+        },
+        {
+          "index": 4,
+          "facilityName": "亀山",
+          "facilityType": "Other",
+          "homeLeader": "梅本 泰宏",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "ファミニュー亀山",
+          "facilityType": "Faminew",
+          "homeLeader": "秋山 兼徳",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "グループリビング亀山",
+          "facilityType": "Group Living",
+          "homeLeader": "秋山 兼徳",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "大台",
+          "facilityType": "Other",
+          "homeLeader": "小野 太紀",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "五ヶ所",
+          "facilityType": "Other",
+          "homeLeader": "栗山 恵理子",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "一志",
+          "facilityType": "Other",
+          "homeLeader": "山川 みどり",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "伊賀",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "川内 利秋"
+        },
+        {
+          "index": 11,
+          "facilityName": "多度柚井",
+          "facilityType": "Other",
+          "homeLeader": "山田 寛",
+          "deputy": "—"
+        },
+        {
+          "index": 12,
+          "facilityName": "ST多度柚井",
+          "facilityType": "ST",
+          "homeLeader": "—",
+          "deputy": "佐藤 史子"
+        },
+        {
+          "index": 13,
+          "facilityName": "いけうら",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "今井 涼"
+        },
+        {
+          "index": 14,
+          "facilityName": "あびこ",
+          "facilityType": "Other",
+          "homeLeader": "大坪 裕子",
+          "deputy": "—"
+        },
+        {
+          "index": 15,
+          "facilityName": "堺浜寺",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "渡辺久美子"
+        },
+        {
+          "index": 16,
+          "facilityName": "堺日置荘北町",
+          "facilityType": "Other",
+          "homeLeader": "佐藤 佑介",
+          "deputy": "—"
+        },
+        {
+          "index": 17,
+          "facilityName": "富田林佐備",
+          "facilityType": "Other",
+          "homeLeader": "境家 真美",
+          "deputy": "—"
+        },
+        {
+          "index": 18,
+          "facilityName": "香芝",
+          "facilityType": "Other",
+          "homeLeader": "泉 公二",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Hyogo Area / Khu vực Hyogo",
+      "areaNameJa": "兵庫エリア",
+      "areaManager": "(釘宮  章高)",
+      "facilityCountDeclared": 14,
+      "facilityCountParsed": 14,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "大阪松",
+          "facilityType": "Other",
+          "homeLeader": "藤本 典彦",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "ST大阪松",
+          "facilityType": "ST",
+          "homeLeader": "—",
+          "deputy": "竹島 千鶴"
+        },
+        {
+          "index": 3,
+          "facilityName": "大阪都島中通",
+          "facilityType": "Other",
+          "homeLeader": "新延 花子",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "ST大阪都島中通",
+          "facilityType": "ST",
+          "homeLeader": "—",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "大阪城東中央",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "遠枝 明日美"
+        },
+        {
+          "index": 6,
+          "facilityName": "ST大阪城東中央",
+          "facilityType": "ST",
+          "homeLeader": "—",
+          "deputy": "宮崎 公子"
+        },
+        {
+          "index": 7,
+          "facilityName": "川西東多田",
+          "facilityType": "Other",
+          "homeLeader": "藤本 幹人",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "川西見野",
+          "facilityType": "Other",
+          "homeLeader": "前田 直樹",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "とうじょう",
+          "facilityType": "Other",
+          "homeLeader": "割石 輝美絵",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "高砂伊保",
+          "facilityType": "Other",
+          "homeLeader": "竹中 啓介",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "明石大久保町茜",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "羽藤 高宏"
+        },
+        {
+          "index": 12,
+          "facilityName": "姫路下手野",
+          "facilityType": "Other",
+          "homeLeader": "草薙 翼",
+          "deputy": "—"
+        },
+        {
+          "index": 13,
+          "facilityName": "加古川尾上",
+          "facilityType": "Other",
+          "homeLeader": "増井 美幸",
+          "deputy": "—"
+        },
+        {
+          "index": 14,
+          "facilityName": "加古川尾上弐番館",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "小原 健太"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Shikoku / Đảo Shikoku",
+      "areaNameJa": "四国",
+      "areaManager": "田中 聡",
+      "facilityCountDeclared": 6,
+      "facilityCountParsed": 18,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "玉野",
+          "facilityType": "Other",
+          "homeLeader": "岸本 宣人",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "倉敷黒崎",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "前田 信樹"
+        },
+        {
+          "index": 3,
+          "facilityName": "土佐蓮池",
+          "facilityType": "Other",
+          "homeLeader": "宮﨑 貴大",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "野市",
+          "facilityType": "Other",
+          "homeLeader": "坂本 恭子",
+          "deputy": "鹿取 史人"
+        },
+        {
+          "index": 5,
+          "facilityName": "高松成合",
+          "facilityType": "Other",
+          "homeLeader": "川島 大輔",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "観音寺大野原",
+          "facilityType": "Other",
+          "homeLeader": "冨田 美貴",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "広島温品",
+          "facilityType": "Other",
+          "homeLeader": "小川 美喜枝",
+          "deputy": "野間 稲穂"
+        },
+        {
+          "index": 8,
+          "facilityName": "広島大林",
+          "facilityType": "Other",
+          "homeLeader": "松山 俊明",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "広島高陽",
+          "facilityType": "Other",
+          "homeLeader": "黒瀬 ひとみ",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "広島亀山",
+          "facilityType": "Other",
+          "homeLeader": "折本 卓司",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "広島大町",
+          "facilityType": "Other",
+          "homeLeader": "山本 愛",
+          "deputy": "—"
+        },
+        {
+          "index": 12,
+          "facilityName": "広島八木",
+          "facilityType": "Other",
+          "homeLeader": "瀬尾 和義",
+          "deputy": "—"
+        },
+        {
+          "index": 13,
+          "facilityName": "周南須々万",
+          "facilityType": "Other",
+          "homeLeader": "金子 歩",
+          "deputy": "—"
+        },
+        {
+          "index": 14,
+          "facilityName": "岩国平田",
+          "facilityType": "Other",
+          "homeLeader": "(岩本 雅樹) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 15,
+          "facilityName": "廿日市地御前",
+          "facilityType": "Other",
+          "homeLeader": "遠藤 秀雄",
+          "deputy": "—"
+        },
+        {
+          "index": 16,
+          "facilityName": "広島矢野西",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "浦元 こずえ"
+        },
+        {
+          "index": 17,
+          "facilityName": "広島東原",
+          "facilityType": "Other",
+          "homeLeader": "伊藤 寿人",
+          "deputy": "—"
+        },
+        {
+          "index": 18,
+          "facilityName": "広島牛田新町",
+          "facilityType": "Other",
+          "homeLeader": "宮本 幸子",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Kyushu / Đảo Kyushu",
+      "areaNameJa": "九州",
+      "areaManager": "中田 憲佑",
+      "facilityCountDeclared": 8,
+      "facilityCountParsed": 8,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "筥松",
+          "facilityType": "Other",
+          "homeLeader": "吉田 味令",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "花立",
+          "facilityType": "Other",
+          "homeLeader": "沼田 健",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "花立2番館",
+          "facilityType": "Other",
+          "homeLeader": "中西 知枝",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "武蔵ケ丘",
+          "facilityType": "Other",
+          "homeLeader": "西田 由佳",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "大分花津留",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "杉本 昌史"
+        },
+        {
+          "index": 6,
+          "facilityName": "大分けやき",
+          "facilityType": "Other",
+          "homeLeader": "河野 信一",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "佐賀川副",
+          "facilityType": "Other",
+          "homeLeader": "椎葉 鉄平",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "北九州曽根",
+          "facilityType": "Other",
+          "homeLeader": "石田 里都子",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Tokyo / Kanagawa #1 / Tokyo & Kanagawa khu 1",
+      "areaNameJa": "東京・神奈川第1",
+      "areaManager": "根本 大",
+      "facilityCountDeclared": 9,
+      "facilityCountParsed": 17,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "江戸川鹿骨",
+          "facilityType": "Other",
+          "homeLeader": "巻島 光治",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "葛飾奥戸",
+          "facilityType": "Other",
+          "homeLeader": "倉前 春奈",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "葛飾青戸",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "竹内 遼平"
+        },
+        {
+          "index": 4,
+          "facilityName": "葛飾西亀有",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "内田 潤"
+        },
+        {
+          "index": 5,
+          "facilityName": "足立加平",
+          "facilityType": "Other",
+          "homeLeader": "宮地 直樹",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "足立堀之内",
+          "facilityType": "Other",
+          "homeLeader": "岩村 映子",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "荒川南千住",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "鴨井 直人"
+        },
+        {
+          "index": 8,
+          "facilityName": "西尾久",
+          "facilityType": "Other",
+          "homeLeader": "柿間 洋子",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "文京本駒込",
+          "facilityType": "Other",
+          "homeLeader": "安藤 公晴",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "板橋高島平",
+          "facilityType": "Other",
+          "homeLeader": "関谷 秀夫",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "ST板橋高島平",
+          "facilityType": "ST",
+          "homeLeader": "明石 みゆき",
+          "deputy": "—"
+        },
+        {
+          "index": 12,
+          "facilityName": "板橋小茂根",
+          "facilityType": "Other",
+          "homeLeader": "村田 泰子",
+          "deputy": "—"
+        },
+        {
+          "index": 13,
+          "facilityName": "ST板橋小茂根",
+          "facilityType": "ST",
+          "homeLeader": "—",
+          "deputy": "池谷 雄樹"
+        },
+        {
+          "index": 14,
+          "facilityName": "板橋徳丸",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "富山 浩明"
+        },
+        {
+          "index": 15,
+          "facilityName": "練馬西大泉",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "石野 雄大"
+        },
+        {
+          "index": 16,
+          "facilityName": "ST練馬西大泉",
+          "facilityType": "ST",
+          "homeLeader": "下川 照男",
+          "deputy": "—"
+        },
+        {
+          "index": 17,
+          "facilityName": "練馬早宮",
+          "facilityType": "Other",
+          "homeLeader": "半田 龍子",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Tokyo / Kanagawa #3 / Tokyo & Kanagawa khu 3",
+      "areaNameJa": "東京・神奈川第3",
+      "areaManager": "森田 稔",
+      "facilityCountDeclared": 8,
+      "facilityCountParsed": 8,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "中野上高田",
+          "facilityType": "Other",
+          "homeLeader": "田草川 麻里",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "ST中野上高田",
+          "facilityType": "ST",
+          "homeLeader": "澁谷 龍之介",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "中野弥生町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "中川 花澄"
+        },
+        {
+          "index": 4,
+          "facilityName": "杉並上高井戸",
+          "facilityType": "Other",
+          "homeLeader": "佐藤 華子",
+          "deputy": "足立 亜莉紗"
+        },
+        {
+          "index": 5,
+          "facilityName": "大田久が原",
+          "facilityType": "Other",
+          "homeLeader": "藤江 大",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "大田大森西",
+          "facilityType": "Other",
+          "homeLeader": "江嵜 静",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "桜新町",
+          "facilityType": "Other",
+          "homeLeader": "山田 君雄",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "調布国領町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "森 広見"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Tokyo / Kanagawa #4 / Tokyo & Kanagawa khu 4",
+      "areaNameJa": "東京・神奈川第4",
+      "areaManager": "小金澤 徹",
+      "facilityCountDeclared": 9,
+      "facilityCountParsed": 9,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "日野万願寺",
+          "facilityType": "Other",
+          "homeLeader": "工藤 ともみ",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "八王子弐分方",
+          "facilityType": "Other",
+          "homeLeader": "尾嶋 孝治",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "八王子上壱分方町",
+          "facilityType": "Other",
+          "homeLeader": "（尾嶋 孝治） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "小平上水南",
+          "facilityType": "Other",
+          "homeLeader": "小幡 勇一",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "ST小平上水南",
+          "facilityType": "ST",
+          "homeLeader": "—",
+          "deputy": "中江 洋太郎"
+        },
+        {
+          "index": 6,
+          "facilityName": "小平仲町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "三谷 麻里"
+        },
+        {
+          "index": 7,
+          "facilityName": "国分寺本多",
+          "facilityType": "Other",
+          "homeLeader": "加納 明莉",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "西東京中町",
+          "facilityType": "Other",
+          "homeLeader": "磯部 祐貴",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "相模原下九沢",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "森田 菜奈未"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Tokyo / Kanagawa #5 / Tokyo & Kanagawa khu 5",
+      "areaNameJa": "東京・神奈川第５",
+      "areaManager": "（髙橋 恒二）",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 7,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "中原下小田中",
+          "facilityType": "Other",
+          "homeLeader": "市川 里栄子",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "川崎蟹ケ谷",
+          "facilityType": "Other",
+          "homeLeader": "宮城 京子",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "町田相原",
+          "facilityType": "Other",
+          "homeLeader": "玉利 裕子",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "町田南成瀬",
+          "facilityType": "Other",
+          "homeLeader": "塩嶋 真由美",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "宮前宮崎",
+          "facilityType": "Other",
+          "homeLeader": "(宮城 京子) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "宮前野川",
+          "facilityType": "Other",
+          "homeLeader": "西澤 知子",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "高津野川",
+          "facilityType": "Other",
+          "homeLeader": "藤原 竜治",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Tokyo / Kanagawa #6 / Tokyo & Kanagawa khu 6",
+      "areaNameJa": "東京・神奈川第6",
+      "areaManager": "（栗野 智彰）",
+      "facilityCountDeclared": 11,
+      "facilityCountParsed": 11,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "横浜大倉山",
+          "facilityType": "Other",
+          "homeLeader": "杉本 大",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "横浜菅田",
+          "facilityType": "Other",
+          "homeLeader": "大河原 聡子",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "横浜瀬谷",
+          "facilityType": "Other",
+          "homeLeader": "横田 祐磨",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "藤沢長後",
+          "facilityType": "Other",
+          "homeLeader": "山本 克栄",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "藤沢遠藤",
+          "facilityType": "Other",
+          "homeLeader": "中島 綾乃",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "藤沢片瀬",
+          "facilityType": "Other",
+          "homeLeader": "角田 司朗",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "逗子沼間",
+          "facilityType": "Other",
+          "homeLeader": "大山 加代",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "小田原前川",
+          "facilityType": "Other",
+          "homeLeader": "室井 まゆみ",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "小田原久野",
+          "facilityType": "Other",
+          "homeLeader": "松井 理恵",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "茅ヶ崎平和町",
+          "facilityType": "Other",
+          "homeLeader": "佐々木 誠",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "新横浜",
+          "facilityType": "Other",
+          "homeLeader": "纐纈 珠紀",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Tokyo / Kanagawa #7 / Tokyo & Kanagawa khu 7",
+      "areaNameJa": "東京・神奈川第7",
+      "areaManager": "松﨑 亜矢",
+      "facilityCountDeclared": 8,
+      "facilityCountParsed": 8,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "綾瀬小園",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "鈴木 恵美子"
+        },
+        {
+          "index": 2,
+          "facilityName": "座間西栗原",
+          "facilityType": "Other",
+          "homeLeader": "（吉田 綾子） *(concurrent / kiêm nhiệm)*",
+          "deputy": "阿南 由紀子"
+        },
+        {
+          "index": 3,
+          "facilityName": "座間",
+          "facilityType": "Other",
+          "homeLeader": "吉田 綾子",
+          "deputy": "平山 啓子"
+        },
+        {
+          "index": 4,
+          "facilityName": "伊勢原神戸",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "佐藤 奈穂美"
+        },
+        {
+          "index": 5,
+          "facilityName": "秦野鶴巻",
+          "facilityType": "Other",
+          "homeLeader": "守屋 美香",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "秦野大けやき",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "千葉 良平"
+        },
+        {
+          "index": 7,
+          "facilityName": "大和高座渋谷",
+          "facilityType": "Other",
+          "homeLeader": "髙橋 真弓",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "ST大和高座渋谷",
+          "facilityType": "ST",
+          "homeLeader": "（髙橋 真弓） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Chiba #1 / Chiba khu 1",
+      "areaNameJa": "千葉第１",
+      "areaManager": "佐藤 ひろみ",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 13,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "千葉小倉",
+          "facilityType": "Other",
+          "homeLeader": "（佐藤 ひろみ） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "佐倉西志津",
+          "facilityType": "Other",
+          "homeLeader": "米村 拓郎",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "印西木下",
+          "facilityType": "Other",
+          "homeLeader": "加瀬 拓也",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "白井冨士",
+          "facilityType": "Other",
+          "homeLeader": "中田 智恵子",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "佐倉上座",
+          "facilityType": "Other",
+          "homeLeader": "佐々木 智子",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "館山亀ヶ原",
+          "facilityType": "Other",
+          "homeLeader": "田村 幸子",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "館山亀ヶ原弐番館",
+          "facilityType": "Other",
+          "homeLeader": "仲島 良一",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "千葉黒砂台",
+          "facilityType": "Other",
+          "homeLeader": "秋本 昌代",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "市原国分寺台",
+          "facilityType": "Other",
+          "homeLeader": "本間 慎之介",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "市原能満",
+          "facilityType": "Other",
+          "homeLeader": "上田 義也",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "市原五井西",
+          "facilityType": "Other",
+          "homeLeader": "伊藤 春輔",
+          "deputy": "—"
+        },
+        {
+          "index": 12,
+          "facilityName": "八千代高津",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "仲 将史"
+        },
+        {
+          "index": 13,
+          "facilityName": "八千代大和田新田",
+          "facilityType": "Other",
+          "homeLeader": "本田 達之",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Chiba #3 / Chiba khu 3",
+      "areaNameJa": "千葉第3",
+      "areaManager": "新田 勇士",
+      "facilityCountDeclared": 6,
+      "facilityCountParsed": 6,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "千葉園生",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "吉川 裕子"
+        },
+        {
+          "index": 2,
+          "facilityName": "船橋二子",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "竹内 千尋"
+        },
+        {
+          "index": 3,
+          "facilityName": "船橋海神",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "満重 勇太"
+        },
+        {
+          "index": 4,
+          "facilityName": "船橋坪井東",
+          "facilityType": "Other",
+          "homeLeader": "寺本 勇也",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "習志野奏の杜",
+          "facilityType": "Other",
+          "homeLeader": "（新田 勇士） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "四街道物井",
+          "facilityType": "Other",
+          "homeLeader": "髙山 貴子",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Chiba #4 / Chiba khu 4",
+      "areaNameJa": "千葉第4",
+      "areaManager": "山田 修",
+      "facilityCountDeclared": 9,
+      "facilityCountParsed": 9,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "市川国分",
+          "facilityType": "Other",
+          "homeLeader": "(中野 雅文) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "南行徳",
+          "facilityType": "Other",
+          "homeLeader": "中野 雅文",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "松戸小金原",
+          "facilityType": "Other",
+          "homeLeader": "高橋 千穂",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "東松戸",
+          "facilityType": "Other",
+          "homeLeader": "鈴木 亮",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "松戸上本郷",
+          "facilityType": "Other",
+          "homeLeader": "(鈴木 亮) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "松戸常盤平",
+          "facilityType": "Other",
+          "homeLeader": "仲田 聖",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "柏の葉",
+          "facilityType": "Other",
+          "homeLeader": "吉田 悠",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "南流山",
+          "facilityType": "Other",
+          "homeLeader": "吉田 幸子",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "流山美原",
+          "facilityType": "Other",
+          "homeLeader": "（山田 修） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Ibaraki / Ibaraki",
+      "areaNameJa": "茨城",
+      "areaManager": "矢口 潤一",
+      "facilityCountDeclared": 6,
+      "facilityCountParsed": 6,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "石岡山吹",
+          "facilityType": "Other",
+          "homeLeader": "高野 由美子",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "石岡青柳",
+          "facilityType": "Other",
+          "homeLeader": "宇田 小百合",
+          "deputy": "唐澤 香織"
+        },
+        {
+          "index": 3,
+          "facilityName": "日立森山町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "根本 香澄"
+        },
+        {
+          "index": 4,
+          "facilityName": "ひたちなか",
+          "facilityType": "Other",
+          "homeLeader": "山本 紀子",
+          "deputy": "深谷 佳祐"
+        },
+        {
+          "index": 5,
+          "facilityName": "ひたちなか中根",
+          "facilityType": "Other",
+          "homeLeader": "山本 朱音",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "日立東町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "長谷川 和也"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Shizuoka #1 / Shizuoka khu 1",
+      "areaNameJa": "静岡第1",
+      "areaManager": "石川 洋規",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 7,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "沼津我入道",
+          "facilityType": "Other",
+          "homeLeader": "長島 功",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "三保松原",
+          "facilityType": "Other",
+          "homeLeader": "臼井 陽一",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "藤枝高柳",
+          "facilityType": "Other",
+          "homeLeader": "山下 裕也",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "ST藤枝高柳",
+          "facilityType": "ST",
+          "homeLeader": "池谷 頼子",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "富士宮",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "遠藤 尚宏"
+        },
+        {
+          "index": 6,
+          "facilityName": "熱海水口",
+          "facilityType": "Other",
+          "homeLeader": "浅倉 麻貴子",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "伊東南町",
+          "facilityType": "Other",
+          "homeLeader": "飯山 妙子",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Shizuoka #2 / Shizuoka khu 2",
+      "areaNameJa": "静岡第2",
+      "areaManager": "（熱田 敏之）",
+      "facilityCountDeclared": 9,
+      "facilityCountParsed": 9,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "菊川",
+          "facilityType": "Other",
+          "homeLeader": "山内 浩之",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "袋井",
+          "facilityType": "Other",
+          "homeLeader": "塩田 圭一郎",
+          "deputy": "木下 翼"
+        },
+        {
+          "index": 3,
+          "facilityName": "湖西",
+          "facilityType": "Other",
+          "homeLeader": "竹田 幸博",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "浜松根洗",
+          "facilityType": "Other",
+          "homeLeader": "袴田 知代乃",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "浜松富塚",
+          "facilityType": "Other",
+          "homeLeader": "篠原 敏夫",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "ST浜松富塚",
+          "facilityType": "ST",
+          "homeLeader": "（篠原 敏夫） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "浜松天竜",
+          "facilityType": "Other",
+          "homeLeader": "村井 賀代子",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "豊橋牛川薬師町",
+          "facilityType": "Other",
+          "homeLeader": "西山 由美",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "アンサンブル浜松尾野",
+          "facilityType": "Ansamble",
+          "homeLeader": "赤堀 紀久子",
+          "deputy": "佐々木 祐介"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Aichi #1 / Aichi khu 1",
+      "areaNameJa": "愛知第1",
+      "areaManager": "菅﨑 美鳥",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 12,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "北名古屋徳重",
+          "facilityType": "Other",
+          "homeLeader": "（菅﨑 美鳥） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "名古屋北久手",
+          "facilityType": "Other",
+          "homeLeader": "吉川 理香",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "中川新家",
+          "facilityType": "Other",
+          "homeLeader": "松田 みどり",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "中川吉津",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "水谷 佳太"
+        },
+        {
+          "index": 5,
+          "facilityName": "八百島",
+          "facilityType": "Other",
+          "homeLeader": "古川 雄一",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "おおはる",
+          "facilityType": "Other",
+          "homeLeader": "(吉川 理香) *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "大治北間島",
+          "facilityType": "Other",
+          "homeLeader": "杉本 雅子",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "弥富",
+          "facilityType": "Other",
+          "homeLeader": "三輪 雅志",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "とこなめ",
+          "facilityType": "Other",
+          "homeLeader": "富永 義弘",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "常滑社辺",
+          "facilityType": "Other",
+          "homeLeader": "高澤 正英",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "常滑大谷",
+          "facilityType": "Other",
+          "homeLeader": "山本 秀雄",
+          "deputy": "蟹江 清美"
+        },
+        {
+          "index": 12,
+          "facilityName": "知多新知",
+          "facilityType": "Other",
+          "homeLeader": "松岡 藤恵",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Aichi #3 / Aichi khu 3",
+      "areaNameJa": "愛知第3",
+      "areaManager": "（中澤 愛）",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 7,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "刈谷野田",
+          "facilityType": "Other",
+          "homeLeader": "百々 俊介",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "安城今本町",
+          "facilityType": "Other",
+          "homeLeader": "★稲垣 弘子 （藤田 春芳）",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "知立西町",
+          "facilityType": "Other",
+          "homeLeader": "日比 佳代",
+          "deputy": "長谷川 三春"
+        },
+        {
+          "index": 4,
+          "facilityName": "豊田高岡",
+          "facilityType": "Other",
+          "homeLeader": "（長尾 淳平） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "豊田松ケ枝",
+          "facilityType": "Other",
+          "homeLeader": "長尾 淳平",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "岡崎本宿",
+          "facilityType": "Other",
+          "homeLeader": "横山 高志",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "アンサンブル豊田曙",
+          "facilityType": "Ansamble",
+          "homeLeader": "—",
+          "deputy": "清水 純"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Gifu #1 / Gifu khu 1",
+      "areaNameJa": "岐阜第1",
+      "areaManager": "鎌田 康利",
+      "facilityCountDeclared": 6,
+      "facilityCountParsed": 6,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "多治見",
+          "facilityType": "Other",
+          "homeLeader": "吉村 ひとみ",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "みずなみ",
+          "facilityType": "Other",
+          "homeLeader": "尾崎 政浩",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "ふしみ",
+          "facilityType": "Other",
+          "homeLeader": "飯田 優香",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "可児土田",
+          "facilityType": "Other",
+          "homeLeader": "（原田 高子） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "可児広見",
+          "facilityType": "Other",
+          "homeLeader": "原田 高子",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "土岐河合",
+          "facilityType": "Other",
+          "homeLeader": "（飯田 優香） *(concurrent / kiêm nhiệm)*",
+          "deputy": "雨池 茂之"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Gifu #2 / Gifu khu 2",
+      "areaNameJa": "岐阜第2",
+      "areaManager": "青木 孝道",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 7,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "さかほぎ",
+          "facilityType": "Other",
+          "homeLeader": "天池 幸代",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "美濃",
+          "facilityType": "Other",
+          "homeLeader": "赤座 友弥",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "関倉知",
+          "facilityType": "Other",
+          "homeLeader": "青木 勇人",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "おがせ",
+          "facilityType": "Other",
+          "homeLeader": "和田 將吾",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "各務原三井町",
+          "facilityType": "Other",
+          "homeLeader": "（長縄 史寛） *(concurrent / kiêm nhiệm)*",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "各務原前洞新町",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "小椋 翔太"
+        },
+        {
+          "index": 7,
+          "facilityName": "各務原鵜沼朝日",
+          "facilityType": "Other",
+          "homeLeader": "長縄 史寛",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Gifu #3 / Gifu khu 3",
+      "areaNameJa": "岐阜第3",
+      "areaManager": "（森 悠弥）",
+      "facilityCountDeclared": 7,
+      "facilityCountParsed": 7,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "岐阜",
+          "facilityType": "Other",
+          "homeLeader": "木戸口 勢津子",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "岐阜正法寺",
+          "facilityType": "Other",
+          "homeLeader": "片岡 惠美子",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "中西郷",
+          "facilityType": "Other",
+          "homeLeader": "五十嵐 和枝",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "福富",
+          "facilityType": "Other",
+          "homeLeader": "—",
+          "deputy": "沖本 茂"
+        },
+        {
+          "index": 5,
+          "facilityName": "ことづか",
+          "facilityType": "Other",
+          "homeLeader": "田中 雅子",
+          "deputy": "安田 有希"
+        },
+        {
+          "index": 6,
+          "facilityName": "やないづ",
+          "facilityType": "Other",
+          "homeLeader": "河村 大吾",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "岐南",
+          "facilityType": "Other",
+          "homeLeader": "稲田 舞",
+          "deputy": "—"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Gifu #4 / Gifu khu 4",
+      "areaNameJa": "岐阜第4",
+      "areaManager": "長野 さつき",
+      "facilityCountDeclared": 8,
+      "facilityCountParsed": 11,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "岐阜羽島",
+          "facilityType": "Other",
+          "homeLeader": "藤掛 大樹",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "たけはな",
+          "facilityType": "Other",
+          "homeLeader": "岩佐 託巳",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "大垣",
+          "facilityType": "Other",
+          "homeLeader": "髙橋 良介",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "大垣木戸",
+          "facilityType": "Other",
+          "homeLeader": "棚瀬 啓一郎",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "すのまた",
+          "facilityType": "Other",
+          "homeLeader": "廣瀬 敏博",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "みずほ",
+          "facilityType": "Other",
+          "homeLeader": "川口 健太郎",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "たるい",
+          "facilityType": "Other",
+          "homeLeader": "所 賢至",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "大垣浅草",
+          "facilityType": "Other",
+          "homeLeader": "宗田 百合子",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "アンサンブル大宮",
+          "facilityType": "Ansamble",
+          "homeLeader": "田鎖洋貴",
+          "deputy": "小林 薫"
+        },
+        {
+          "index": 10,
+          "facilityName": "アンサンブル大宮日進",
+          "facilityType": "Ansamble",
+          "homeLeader": "市川 隆弘",
+          "deputy": "我妻 由記子"
+        },
+        {
+          "index": 11,
+          "facilityName": "アンサンブル浦和",
+          "facilityType": "Ansamble",
+          "homeLeader": "平田 孝",
+          "deputy": "早坂 吉人 村田 将大"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Tokutei Facilities / Cơ sở Tokutei (đặc thù)",
+      "areaNameJa": "特定施設",
+      "areaManager": "運営二課",
+      "facilityCountDeclared": 3,
+      "facilityCountParsed": 3,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "ファミニュー石神井",
+          "facilityType": "Faminew",
+          "homeLeader": "橋本 剛明",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "ファミニュー大森南",
+          "facilityType": "Faminew",
+          "homeLeader": "斎藤 秀昭",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "ファミニューすみだ文花",
+          "facilityType": "Faminew",
+          "homeLeader": "後藤 洋平",
+          "deputy": "熊谷 智美"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Urban Low-Cost Housing Division / Bộ phận nhà ở giá rẻ đô thị (TK)",
+      "areaNameJa": "都市型軽費事業部",
+      "areaManager": "梅本 貴志",
+      "facilityCountDeclared": 11,
+      "facilityCountParsed": 11,
+      "facilities": [
+        {
+          "index": 1,
+          "facilityName": "TK中野上高田",
+          "facilityType": "TK",
+          "homeLeader": "關口 秀雄",
+          "deputy": "—"
+        },
+        {
+          "index": 2,
+          "facilityName": "TK世田谷鎌田",
+          "facilityType": "TK",
+          "homeLeader": "嶋田 直樹",
+          "deputy": "—"
+        },
+        {
+          "index": 3,
+          "facilityName": "TK大田矢口",
+          "facilityType": "TK",
+          "homeLeader": "大山 英寿",
+          "deputy": "—"
+        },
+        {
+          "index": 4,
+          "facilityName": "TK新宿下落合",
+          "facilityType": "TK",
+          "homeLeader": "野口 正人",
+          "deputy": "—"
+        },
+        {
+          "index": 5,
+          "facilityName": "TK新宿中落合",
+          "facilityType": "TK",
+          "homeLeader": "高増 敬一",
+          "deputy": "—"
+        },
+        {
+          "index": 6,
+          "facilityName": "TK中野沼袋",
+          "facilityType": "TK",
+          "homeLeader": "小須田 透",
+          "deputy": "—"
+        },
+        {
+          "index": 7,
+          "facilityName": "TK浮間舟渡",
+          "facilityType": "TK",
+          "homeLeader": "大橋 幸子",
+          "deputy": "—"
+        },
+        {
+          "index": 8,
+          "facilityName": "TK板橋小茂根",
+          "facilityType": "TK",
+          "homeLeader": "坂本 大治",
+          "deputy": "—"
+        },
+        {
+          "index": 9,
+          "facilityName": "TK杉並上高井戸",
+          "facilityType": "TK",
+          "homeLeader": "高野江 泰介",
+          "deputy": "—"
+        },
+        {
+          "index": 10,
+          "facilityName": "TK練馬北町",
+          "facilityType": "TK",
+          "homeLeader": "松原 寛",
+          "deputy": "—"
+        },
+        {
+          "index": 11,
+          "facilityName": "愛の家みらい訪問看護ステーション大森",
+          "facilityType": "Visiting Nurse",
+          "homeLeader": "中武 展子",
+          "deputy": "—"
+        }
+      ]
+    }
+  ]
+}

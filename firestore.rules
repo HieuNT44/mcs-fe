@@ -1,0 +1,30 @@
+rules_version = '2';
+
+/**
+ * `userProfiles` — default collection from `FIREBASE_USER_PROFILES_COLLECTION`.
+ *
+ * - Firebase Admin SDK (Next.js server actions) bypasses these rules.
+ * - Client SDK: signed-in users may read their own profile and update only
+ *   self-service fields; access scope fields must stay unchanged on update.
+ */
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /userProfiles/{profileId} {
+      allow read: if request.auth != null && request.auth.uid == profileId;
+
+      allow create: if request.auth != null && request.auth.uid == profileId;
+
+      allow update: if request.auth != null && request.auth.uid == profileId
+        && request.resource.data.accessLevel == resource.data.accessLevel
+        && request.resource.data.divisionIds == resource.data.divisionIds
+        && request.resource.data.areaIds == resource.data.areaIds
+        && request.resource.data.facilityIds == resource.data.facilityIds;
+
+      allow delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

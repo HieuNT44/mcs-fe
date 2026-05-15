@@ -1,0 +1,86 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.chartBox {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px 24px 16px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.headRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  width: 100%;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.titleIcon {
+  display: inline-flex;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+.titleIconHl {
+  color: #2563EB;
+}
+
+.titleIconStaff {
+  color: #0891B2;
+}
+
+.title {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: #111827;
+}
+
+.filterWrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.filterLabel {
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #6B7280;
+}
+
+.periodSegmented {
+  min-width: 0;
+}
+
+.periodSegmented.periodSegmented :global(.ant-segmented) {
+  border-radius: 8px;
+}
+
+.chartPlot {
+  width: 100%;
+  min-width: 0;
+  min-height: 380px;
+}

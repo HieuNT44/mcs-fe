@@ -1,0 +1,120 @@
+.root {
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  background: #FAFAFA;
+}
+
+.root :global(.ant-card-head) {
+  border-bottom: 1px solid #E8E8E8;
+  font-weight: 700;
+}
+
+.root :global(.ant-card-body) {
+  padding: 20px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #262626;
+}
+
+.split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.panel {
+  box-sizing: border-box;
+  flex: 1 1 calc(50% - 8px);
+  min-width: min(100%, 280px);
+  padding: 12px 14px 14px;
+  border-radius: 10px;
+  border: 1px solid #E8E8E8;
+  background: #FFFFFF;
+}
+
+.rankingHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.rankingHeadIcon {
+  flex-shrink: 0;
+  font-size: 20px;
+  color: #FF4D4F;
+}
+
+.rankingHeadIcon svg {
+  fill: #FF4D4F;
+}
+
+.rankingHeadTitle {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #262626;
+}
+
+.rankList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rankItem {
+  margin-bottom: 22px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.rankRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.rankLabel {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #262626;
+  word-break: break-word;
+}
+
+.rankMeta {
+  flex-shrink: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #595959;
+  white-space: nowrap;
+}
+
+.rankPct {
+  color: #8C8C8C;
+}
+
+.barTrack {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #E8E8E8;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 6px;
+  background: #FF4D4F;
+}

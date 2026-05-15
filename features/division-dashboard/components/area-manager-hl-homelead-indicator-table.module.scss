@@ -1,0 +1,47 @@
+.AreaManagerHlHomeleadIndicatorTable {
+  margin-top: 8px;
+}
+
+.card {
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+}
+
+.card :global(.ant-card-head) {
+  border-bottom: 1px solid #E8E8E8;
+  font-weight: 700;
+}
+
+.card :global(.ant-card-head-title) {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #262626;
+}
+
+.card :global(.ant-card-body) {
+  padding: 16px 20px 20px;
+}
+
+.table {
+  font-size: 13px;
+}
+
+.metricGood {
+  color: #52C41A;
+  font-weight: 600;
+}
+
+.metricNormal {
+  color: #1677FF;
+  font-weight: 600;
+}
+
+.metricBad {
+  color: #CF1322;
+  font-weight: 600;
+}
+
+.metricEmpty {
+  color: #8C8C8C;
+  font-weight: 500;
+}

@@ -1,0 +1,376 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+  width: 100%;
+}
+
+.topCard {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.topCardHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  width: 100%;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.topCardHeadRight {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  margin-left: auto;
+}
+
+.fieldLabel {
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #6B7280;
+}
+
+.areaSelect {
+  width: min(100%, 280px);
+  min-width: 200px;
+}
+
+.areaSelect.areaSelect :global(.ant-select-selector) {
+  border-radius: 8px;
+  border-color: #A0C4FF;
+  min-height: 40px;
+  padding-block: 4px;
+}
+
+.areaSelect.areaSelect :global(.ant-select-selection-item) {
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.5;
+}
+
+.areaSingleName {
+  display: inline-block;
+  width: min(100%, 280px);
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #A0C4FF;
+  background: #F8FAFF;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #111827;
+}
+
+.kpiChipGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 12px;
+  width: 100%;
+}
+
+.kpiChip {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border-style: solid;
+  border-width: 1px;
+  box-sizing: border-box;
+}
+
+.kpiChipLabel {
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #6B7280;
+}
+
+.kpiChipValue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 4px;
+  min-width: 0;
+  line-height: 1.2;
+}
+
+.kpiChipArea {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.kpiChipSep {
+  font-size: 12px;
+  font-weight: 500;
+  color: #9CA3AF;
+  line-height: 1.2;
+}
+
+.kpiChipCompany {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6B7280;
+  line-height: 1.2;
+}
+
+.kpiChipNeutral {
+  border-color: #E5E7EB;
+  background: #FAFAFA;
+
+  .kpiChipArea {
+    color: #111827;
+  }
+}
+
+.kpiChipGood {
+  border-color: #B7EB8F;
+  background: #F6FFED;
+
+  .kpiChipArea {
+    color: #237804;
+  }
+}
+
+.kpiChipNormal {
+  border-color: #91D5FF;
+  background: #E6F7FF;
+
+  .kpiChipArea {
+    color: #0958D9;
+  }
+}
+
+.kpiChipBad {
+  border-color: #FFA39E;
+  background: #FFF1F0;
+
+  .kpiChipArea {
+    color: #A8071A;
+  }
+}
+
+.detailSplit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 32px;
+  width: 100%;
+  padding-top: 16px;
+  border-top: 1px solid #F3F4F6;
+}
+
+.detailColumn {
+  min-width: 0;
+}
+
+.detailColumnTitle {
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.detailEmpty {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6B7280;
+}
+
+.miniGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 12px;
+  margin-top: 8px;
+}
+
+.miniStat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border-style: solid;
+  border-width: 1px;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.miniStatLabel {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6B7280;
+}
+
+.miniStatValue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 3px;
+  min-width: 0;
+  line-height: 1.2;
+}
+
+.miniStatArea {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.miniStatSep {
+  font-size: 11px;
+  font-weight: 500;
+  color: #9CA3AF;
+  line-height: 1.2;
+}
+
+.miniStatCompany {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6B7280;
+  line-height: 1.2;
+}
+
+.miniStatGood {
+  border-color: #B7EB8F;
+  background: #F6FFED;
+
+  .miniStatArea {
+    color: #237804;
+  }
+}
+
+.miniStatNormal {
+  border-color: #91D5FF;
+  background: #E6F7FF;
+
+  .miniStatArea {
+    color: #0958D9;
+  }
+}
+
+.miniStatBad {
+  border-color: #FFA39E;
+  background: #FFF1F0;
+
+  .miniStatArea {
+    color: #A8071A;
+  }
+}
+
+.miniStatEmpty {
+  border-color: #D9D9D9;
+  background: #FAFAFA;
+
+  .miniStatArea {
+    color: #8C8C8C;
+  }
+}
+
+@media (max-width: 768px) {
+  .detailSplit {
+    grid-template-columns: 1fr;
+  }
+
+  .miniGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kpiChipGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bottomRow {
+  display: grid;
+  /* minmax(0, 1fr) avoids Radar chart intrinsic min-width squeezing the issues column off-screen */
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .bottomRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.radarCard,
+.issuesCard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 420px;
+  padding: 20px 24px 16px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: #111827;
+}
+
+.radarIcon {
+  display: inline-flex;
+  font-size: 18px;
+  color: #2563EB;
+}
+
+.radarPlot {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 380px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.issuesIcon {
+  display: inline-flex;
+  font-size: 18px;
+  color: #F5222D;
+}
+
+.issuesCardSplit {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}

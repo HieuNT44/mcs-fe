@@ -1,0 +1,339 @@
+.surveyTabs {
+  margin-top: 16px;
+}
+
+.surveyTabs :global(.ant-tabs-nav) {
+  margin-bottom: 20px;
+}
+
+.subsectionTitle {
+  color: var(--color-text-black);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+.questionList {
+  color: var(--color-text-black);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  list-style: disc;
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+.questionListItem {
+  margin-bottom: 10px;
+  padding-left: 4px;
+  word-break: break-word;
+}
+
+.questionListItem:last-child {
+  margin-bottom: 0;
+}
+
+.questionListLead {
+  font-weight: 600;
+}
+
+.questionListSep {
+  font-weight: 600;
+}
+
+.questionListBody {
+  font-weight: 400;
+}
+
+.questionListEmpty {
+  display: block;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.questionCollapse {
+  background: transparent;
+}
+
+.questionCollapse :global(.ant-collapse-item) {
+  border-bottom: 1px solid var(--color-stone-02);
+}
+
+.questionCollapse :global(.ant-collapse-header) {
+  align-items: flex-start;
+  padding: 12px 8px 12px 0;
+}
+
+.questionCollapse :global(.ant-collapse-content-box) {
+  padding: 0 0 12px;
+}
+
+.questionCollapseLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 100%;
+  text-align: left;
+}
+
+.questionCollapseTitle {
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.questionCollapsePurpose {
+  display: block;
+  font-size: var(--text-xs);
+  line-height: 1.5;
+}
+
+.section {
+  margin-bottom: 32px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sectionTitle {
+  align-items: center;
+  color: var(--color-text-black);
+  display: flex;
+  gap: 10px;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.sectionTitleIcon {
+  color: var(--color-product-main);
+  flex-shrink: 0;
+  font-size: var(--text-xl);
+}
+
+.thresholdTable {
+  :global(.ant-table-tbody > tr > td) {
+    overflow: hidden;
+    vertical-align: top;
+    word-break: break-word;
+  }
+
+  :global(.ant-table-thead > tr > th) {
+    overflow: hidden;
+    word-break: break-word;
+  }
+}
+
+.bestPracticeColumnHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bestPracticeHeadBadge {
+  background: #E6F4FF;
+  border: none;
+  color: #0958D9;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.bestPracticeHeadBadgeAlt {
+  background: #F6FFED;
+  border: none;
+  color: #389E0D;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.bestPracticeCell {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 100%;
+  min-width: 0;
+  width: 100%;
+}
+
+.bestPracticePersonaBadge {
+  align-self: flex-start;
+  background: #F3F4F6;
+  border: none;
+  color: #374151;
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 100%;
+}
+
+.bestPracticeBadges {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  min-width: 0;
+  width: 100%;
+}
+
+.bestPracticeTableCell {
+  max-width: 380px;
+  min-width: 0;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.bestPracticeBadges .bestPracticeBadge:global(.ant-tag) {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #1E40AF;
+  display: block;
+  font-size: 12px;
+  height: auto;
+  line-height: 1.5;
+  margin: 0;
+  margin-inline-end: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 6px 10px;
+  white-space: normal;
+  width: 100%;
+  word-break: break-word;
+}
+
+/** Compact "Setting điểm" cells: smaller copy + single-line label + input rows. */
+.settingCell {
+  font-size: var(--text-xs);
+  line-height: 1.5;
+}
+
+.settingStack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settingRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.settingLabel {
+  color: var(--color-text-grey);
+  flex-shrink: 0;
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.settingHint {
+  color: var(--color-text-grey);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.settingInputNumber {
+  flex: 0 0 auto;
+  width: 76px;
+}
+
+.settingInputNumber :global(.ant-input-number-input) {
+  font-size: var(--text-xs);
+}
+
+.settingReadOnlyValue {
+  color: var(--color-text-black);
+  flex: 0 0 auto;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1.5;
+  min-width: 52px;
+}
+
+.cellProse {
+  max-width: 100%;
+}
+
+.cellProseBody {
+  color: var(--color-text-black);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.cellProseBody ~ .formulaBlock {
+  margin-top: 10px;
+}
+
+.formulaBlock {
+  background: #E6F7FF;
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: var(--color-product-main);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  padding: 10px 12px;
+  word-break: break-word;
+}
+
+.cellProseListTitle {
+  color: var(--color-text-grey);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 12px 0 6px;
+  text-transform: uppercase;
+}
+
+.cellProseList {
+  color: var(--color-text-black);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  list-style: disc;
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+.cellProseListItem {
+  margin-bottom: 10px;
+  padding-left: 4px;
+  word-break: break-word;
+}
+
+.cellProseListItem:last-child {
+  margin-bottom: 0;
+}
+
+.cellProseListLead {
+  font-weight: 600;
+}
+
+.cellProseListSep {
+  font-weight: 600;
+}
+
+.cellProseListBody {
+  font-weight: 400;
+}
+
+.cellProseFoot {
+  border-top: 1px solid var(--color-stone-02);
+  color: var(--color-text-grey);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  margin: 12px 0 0;
+  padding-top: 10px;
+}

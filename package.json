@@ -1,0 +1,39 @@
+{
+  "name": "mcs-fe",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "seed:firebase-users": "sh -c 'if [ -f .env.local ]; then exec node --env-file=.env.local scripts/seed-firebase-test-users.mjs; elif [ -f .env ]; then exec node --env-file=.env scripts/seed-firebase-test-users.mjs; else echo \"Create .env.local or .env with FIREBASE_SERVICE_ACCOUNT_JSON\"; exit 1; fi'",
+    "sheets:accounts": "node scripts/generate-account-sheets.mjs"
+  },
+  "dependencies": {
+    "@ant-design/charts": "^2.6.7",
+    "@ant-design/nextjs-registry": "^1.3.0",
+    "@hookform/resolvers": "^5.2.2",
+    "antd": "^6.3.7",
+    "firebase": "^12.13.0",
+    "firebase-admin": "^13.9.0",
+    "next": "16.2.5",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.75.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.4.3",
+    "zustand": "^5.0.13"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.5",
+    "sass": "^1.99.0",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5"
+  }
+}

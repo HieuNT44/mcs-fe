@@ -1,0 +1,125 @@
+/* Body scroll height 392px ≈ 10 rows at Ant Design small size (~39px/row). Set in Table scroll.y. */
+
+.DivisionAreaPerformanceTable {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  width: 100%;
+
+  .pageSectionTitle {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #23221E;
+  }
+}
+
+.tableBodyHost {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+}
+
+.bottomScrollHint {
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 22px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  box-shadow: 0 -12px 24px -8px rgba(17, 24, 39, 0.16);
+}
+
+.bottomScrollHintVisible {
+  opacity: 1;
+}
+
+.areaTable {
+  width: 100%;
+}
+
+.areaColumn {
+  min-width: 320px;
+  box-sizing: border-box;
+}
+
+.areaTable :global(.ant-table-thead > tr > th) {
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #434343;
+  background: #FAFAFA;
+}
+
+.areaTable :global(.ant-table-tbody > tr > td) {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Light warning tint when the area has at least one alert-target staff member */
+/* Avoid :global(> ...) — Lightning CSS / CSS modules report "Invalid empty selector". */
+.alertRow :global(td.ant-table-cell) {
+  background: #FFF1F0;
+}
+
+.alertRow:hover :global(td.ant-table-cell) {
+  background: #FFE7E6;
+}
+
+/* Horizontal emphasis only (no vertical column rules) */
+.areaTable :global(.ant-table-cell) {
+  border-inline-end: none;
+}
+
+.cellMuted {
+  color: #8C8C8C;
+}
+
+.dangerValue {
+  color: #CF1322;
+  font-weight: 600;
+}
+
+.areaNameLink {
+  font-weight: 600;
+}
+
+.areaNameButton {
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  background: none;
+  font: inherit;
+  color: #1677FF;
+  text-align: left;
+  text-decoration: underline;
+}
+
+.areaNameButton:hover {
+  color: #0958D9;
+}
+
+.areaNameButton:focus-visible {
+  outline: 2px solid #1677FF;
+  outline-offset: 2px;
+}
+
+.detailLink {
+  margin-left: 8px;
+  font-size: 12px;
+}
+
+.issueCell {
+  display: block;
+  max-width: 100%;
+  line-height: 1.5;
+  color: #262626;
+}

@@ -1,0 +1,145 @@
+.toolbarSummaryText {
+  color: var(--color-text-black);
+  line-height: 1.5;
+}
+
+.toolbarFilters {
+  :global(.ant-picker),
+  :global(.ant-picker input),
+  :global(.ant-select .ant-select-selector) {
+    color: var(--color-text-black);
+  }
+
+  :global(.ant-picker-input input::placeholder) {
+    color: var(--color-text-black);
+    opacity: 1;
+  }
+
+  :global(.ant-select-selection-placeholder) {
+    color: var(--color-text-black);
+  }
+
+  :global(.ant-select-disabled .ant-select-selector) {
+    color: #595959;
+  }
+
+  :global(.ant-select-disabled .ant-select-selection-placeholder) {
+    color: #595959;
+  }
+}
+
+.cellWrap {
+  white-space: normal;
+  word-break: break-word;
+  line-height: 1.5;
+}
+
+.clamped3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  word-break: break-word;
+  white-space: normal;
+  line-height: 1.5;
+}
+
+.headerQuestion {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.headerQuestionIcon {
+  flex-shrink: 0;
+  cursor: help;
+  color: var(--ant-color-text-secondary);
+  font-size: 14px;
+}
+
+.thQuestion {
+  border-inline-end: 1px solid var(--color-border-default);
+  white-space: nowrap;
+  word-break: normal;
+}
+
+.thLeadEnd {
+  border-inline-end: 1px solid var(--color-border-default);
+}
+
+.tdQuestion,
+.tdLeadEnd {
+  border-inline-end: 1px solid var(--color-border-default);
+}
+
+.tableShell {
+  :global(.ant-table-tbody > tr > td) {
+    vertical-align: top;
+  }
+}
+
+.tableWithAvg {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  :global(.ant-table) {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+  }
+}
+
+.avgBarWrap {
+  align-items: stretch;
+  background: var(--color-stone-02);
+  border-bottom: 1px solid var(--color-border-default);
+  box-sizing: border-box;
+  display: flex;
+}
+
+.avgBarLead {
+  background: var(--color-stone-02);
+  border-inline-end: 1px solid var(--color-border-default);
+  box-sizing: border-box;
+  color: var(--color-text-black);
+  flex-shrink: 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 12px 16px;
+  word-break: break-word;
+}
+
+.avgBarScrollRegion {
+  background: var(--color-stone-02);
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.avgBarNums {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.avgBarCell {
+  background: var(--color-stone-02);
+  border-inline-end: 1px solid var(--color-border-default);
+  box-sizing: border-box;
+  color: var(--color-text-grey);
+  flex-shrink: 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 12px 16px;
+  text-align: center;
+}
+
+.avgBarCell:last-child {
+  border-inline-end: none;
+}

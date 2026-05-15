@@ -1,0 +1,184 @@
+.DivisionHlAreaInsightPanel {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #E8E8E8;
+}
+
+.split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.pane {
+  flex: 1 1 280px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.paneHalf {
+  flex: 1 1 calc(50% - 8px);
+  max-width: 100%;
+}
+
+.heatmapShell {
+  min-height: 320px;
+  width: 100%;
+}
+
+.heatmapChartWrap :global(.g2-axis-x .g2-axis-label),
+.heatmapChartWrap :global(.g2-axis-y .g2-axis-label) {
+  font-size: 14px;
+}
+
+/* Keep X category labels horizontal (avoid default vertical rotation for long text). */
+.heatmapChartWrap :global(.g2-axis-x .g2-axis-label text) {
+  transform: none;
+  writing-mode: horizontal-tb;
+  text-anchor: middle;
+}
+
+.manualLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  margin-top: 12px;
+  padding-top: 0;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legendSwatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.legendText {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #595959;
+}
+
+.rankFilterRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.rankFilterLabel {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #595959;
+  flex-shrink: 0;
+}
+
+.rankFilterSelect {
+  min-width: 200px;
+  flex: 1 1 200px;
+  max-width: 360px;
+}
+
+.rankBlock {
+  margin-bottom: 16px;
+}
+
+.rankBlock:last-child {
+  margin-bottom: 0;
+}
+
+.rankHeading {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rankHeadingTop {
+  color: #262626;
+}
+
+.rankHeadingText {
+  color: #262626;
+}
+
+.rankHeadingBookmark {
+  flex-shrink: 0;
+  width: 5px;
+  min-height: 18px;
+  align-self: stretch;
+  border-radius: 2px 1px 1px 2px;
+  background: #262626;
+}
+
+.rankHeadingBookmarkWarn {
+  flex-shrink: 0;
+  width: 5px;
+  min-height: 18px;
+  align-self: stretch;
+  border-radius: 2px 1px 1px 2px;
+  background: #CF1322;
+}
+
+.rankHeadingWarnTitle {
+  color: #CF1322;
+}
+
+.rankTable {
+  margin-top: 4px;
+}
+
+.rankTable :global(.ant-table-thead > tr > th) {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.rankTable :global(.ant-table-tbody > tr > td) {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.scoreGood {
+  color: #73D13D;
+  font-weight: 600;
+}
+
+.scoreNormal {
+  color: #1677FF;
+  font-weight: 600;
+}
+
+.scoreBad {
+  color: #CF1322;
+  font-weight: 600;
+}
+
+.scoreMuted {
+  color: #8C8C8C;
+}
+
+.emptyHint {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8C8C8C;
+}
+
+.areaNameNavLink {
+  padding: 0;
+  height: auto;
+  vertical-align: baseline;
+}

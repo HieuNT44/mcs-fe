@@ -1,0 +1,63 @@
+{
+  "collection": "userProfiles",
+  "documentId_note": "Use the Firebase Auth UID as the document ID for each profile.",
+  "examples": {
+    "level_0_executive_full_access": {
+      "fullName": "Sample Executive",
+      "email": "executive@example.com",
+      "accessLevel": 0,
+      "divisionIds": [],
+      "areaIds": [],
+      "facilityIds": []
+    },
+    "level_1_division_gm": {
+      "fullName": "Sample Division GM",
+      "email": "division-gm@example.com",
+      "accessLevel": 1,
+      "divisionIds": ["division-tokyo-kanagawa", "division-saitama-2"],
+      "areaIds": [],
+      "facilityIds": []
+    },
+    "level_2_area_manager": {
+      "fullName": "Sample Area Manager",
+      "email": "area-manager@example.com",
+      "accessLevel": 2,
+      "divisionIds": ["division-tokyo-kanagawa"],
+      "areaIds": ["area-tokyo-kanagawa-no1", "area-tokyo-kanagawa-no2"],
+      "facilityIds": []
+    },
+    "level_2_area_manager_denormalized_facilities": {
+      "fullName": "Sample Area Manager (facility list)",
+      "email": "area-manager-alt@example.com",
+      "accessLevel": 2,
+      "divisionIds": [],
+      "areaIds": [],
+      "facilityIds": ["facility-edogawa-shikaku", "facility-katsushika-akudo"]
+    },
+    "level_3_homucho_single_facility": {
+      "fullName": "Sample Homucho",
+      "email": "homucho@example.com",
+      "accessLevel": 3,
+      "divisionIds": [],
+      "areaIds": [],
+      "facilityIds": ["facility-edogawa-shikaku"]
+    },
+    "level_3_homucho_dual_facilities_concurrent": {
+      "fullName": "Sample Homucho concurrent",
+      "email": "homucho-double@example.com",
+      "accessLevel": 3,
+      "divisionIds": [],
+      "areaIds": [],
+      "facilityIds": ["facility-zama", "facility-zama-nishikurihara"]
+    }
+  },
+  "field_reference": {
+    "fullName": "string — display name (sync with Auth displayName recommended)",
+    "email": "string — optional duplicate for ops; Auth email remains primary",
+    "accessLevel": "number — 0 | 1 | 2 | 3",
+    "divisionIds": "string[] — empty for level 0; divisions for filtering at level 1+",
+    "areaIds": "string[] — used mainly at level 2",
+    "facilityIds": "string[] — level 3; level 2 may use for denormalized lists",
+    "updatedAt": "timestamp — optional server set on write"
+  }
+}

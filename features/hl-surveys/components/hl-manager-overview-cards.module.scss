@@ -1,0 +1,124 @@
+.root {
+  margin-bottom: 24px;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.card {
+  border-radius: 8px;
+  border-style: solid;
+  border-width: 1px;
+  line-height: 1.5;
+}
+
+.cardBad {
+  border-color: #FF7875;
+  background: #FFF1F0;
+}
+
+.cardNormal {
+  border-color: #69B1FF;
+  background: #E6F4FF;
+}
+
+.cardGood {
+  border-color: #73D13D;
+  background: #F6FFED;
+}
+
+.cardEmpty {
+  border-color: #D9D9D9;
+  background: #FAFAFA;
+}
+
+.cardTitleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.cardTitle {
+  font-size: 13px;
+  font-weight: 600;
+  flex: 1;
+  min-width: 0;
+  color: var(--ant-color-text);
+  line-height: 1.5;
+}
+
+.titleInfoIcon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #8C8C8C;
+  cursor: help;
+  font-size: 14px;
+}
+
+.tooltipBody {
+  max-width: 400px;
+  line-height: 1.5;
+  font-size: 12px;
+}
+
+.tooltipSection {
+  margin-bottom: 10px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.tooltipLabel {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.tooltipText {
+  margin: 0;
+}
+
+.score {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--ant-color-text);
+  line-height: 1.5;
+}
+
+.legend {
+  margin-top: 12px;
+  line-height: 1.5;
+  color: var(--ant-color-text-secondary);
+  font-size: 12px;
+}
+
+.legendIntro {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--ant-color-text);
+}
+
+.legendBlock {
+  margin-bottom: 8px;
+}
+
+.legendItems {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  line-height: 1.5;
+}
+
+.legendSep {
+  color: #D9D9D9;
+  user-select: none;
+}
